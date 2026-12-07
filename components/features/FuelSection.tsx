@@ -1,16 +1,7 @@
 import { siteConfig } from "@/config/site";
-import { Car, Truck, Zap } from "lucide-react";
+import { Car, Truck, Fuel, Phone } from "lucide-react";
 
-const carFuels = [
-  { name: "Regular Unleaded", octane: "87",   price: siteConfig.fuelPrices.car.unleaded },
-  { name: "Premium Unleaded", octane: "91+",  price: siteConfig.fuelPrices.car.premium  },
-  { name: "E85 Flex Fuel",    octane: "E85",  price: siteConfig.fuelPrices.car.e85      },
-];
-
-const truckFuels = [
-  { name: "Ultra Low Sulfur Diesel", octane: "ULSD", price: siteConfig.fuelPrices.truck.diesel },
-  { name: "Diesel Exhaust Fluid",    octane: "DEF",  price: siteConfig.fuelPrices.truck.def    },
-];
+const { car: carFuels, truck: truckFuels } = siteConfig.fuelTypes;
 
 export function FuelSection() {
   return (
@@ -23,16 +14,31 @@ export function FuelSection() {
         {/* Header */}
         <div className="text-center mb-16 md:mb-20">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-sinclair-green/25 bg-sinclair-green/8 mb-6">
-            <Zap size={12} className="text-sinclair-green" />
-            <span className="text-sinclair-green text-[11px] font-semibold uppercase tracking-[0.2em]">Live Fuel Pricing</span>
+            <Fuel size={12} className="text-sinclair-green" />
+            <span className="text-sinclair-green text-[11px] font-semibold uppercase tracking-[0.2em]">At The Pump</span>
           </div>
-          <h2 className="text-white mb-4">Today&apos;s Prices</h2>
+          <h2 className="text-white mb-4">Fuel We Carry</h2>
           <p className="text-white/55 text-base max-w-md mx-auto">
-            Competitive rates for passenger vehicles and commercial trucks.
+            Every grade on-site, 24 hours a day — including E85 flex fuel.
           </p>
         </div>
 
-        {/* Price boards */}
+        {/* E85 callout — the single most common question on the phone */}
+        <div className="max-w-5xl mx-auto mb-6">
+          <div className="rounded-2xl border border-sinclair-green/30 bg-sinclair-green/[0.07] px-6 py-5 flex flex-col sm:flex-row sm:items-center gap-4">
+            <div className="w-14 h-14 rounded-xl bg-sinclair-green/15 border border-sinclair-green/25 flex items-center justify-center flex-shrink-0">
+              <span className="text-sinclair-green font-black text-base">E85</span>
+            </div>
+            <div className="flex-1">
+              <p className="text-white font-bold text-lg">Yes, we have E85.</p>
+              <p className="text-white/55 text-sm">
+                E85 flex fuel is available at the pump every day — no need to call ahead.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        {/* Grade boards */}
         <div className="grid lg:grid-cols-2 gap-4 md:gap-6 max-w-5xl mx-auto">
           {/* Car board */}
           <div className="rounded-2xl border border-white/[0.06] overflow-hidden bg-midnight-100">
@@ -41,23 +47,20 @@ export function FuelSection() {
               <span className="text-white font-semibold text-sm uppercase tracking-widest">Passenger Vehicles</span>
             </div>
             <div className="p-4 space-y-3">
-              {carFuels.map((fuel, i) => (
+              {carFuels.map((fuel) => (
                 <div
-                  key={i}
-                  className="flex items-center justify-between p-5 rounded-xl border border-white/[0.04] hover:border-sinclair-green/20 hover:bg-sinclair-green/[0.04] transition-all duration-200 group"
+                  key={fuel.grade}
+                  className="flex items-center gap-4 p-5 rounded-xl border border-white/[0.04] hover:border-sinclair-green/20 hover:bg-sinclair-green/[0.04] transition-all duration-200"
                 >
-                  <div className="flex items-center gap-4">
-                    <div className="w-10 h-10 rounded-lg bg-sinclair-green/10 border border-sinclair-green/15 flex items-center justify-center flex-shrink-0">
-                      <span className="text-sinclair-green font-black text-xs">{fuel.octane}</span>
-                    </div>
-                    <div>
-                      <p className="text-white/80 font-medium text-sm">{fuel.name}</p>
-                      <p className="text-white/55 text-xs">per gallon</p>
-                    </div>
+                  <div className="w-11 h-11 rounded-lg bg-sinclair-green/10 border border-sinclair-green/15 flex items-center justify-center flex-shrink-0">
+                    <span className="text-sinclair-green font-black text-xs">{fuel.grade}</span>
                   </div>
-                  <div className="text-3xl md:text-4xl font-black text-sinclair-green font-display tracking-tight">
-                    {fuel.price}
-                  </div>
+                  <p className="text-white/80 font-medium text-sm">{fuel.name}</p>
+                  {"highlight" in fuel && fuel.highlight && (
+                    <span className="ml-auto text-[10px] font-bold uppercase tracking-[0.15em] text-sinclair-green border border-sinclair-green/30 rounded-full px-2.5 py-1">
+                      Available
+                    </span>
+                  )}
                 </div>
               ))}
             </div>
@@ -70,41 +73,35 @@ export function FuelSection() {
               <span className="text-white font-semibold text-sm uppercase tracking-widest">Commercial Trucks</span>
             </div>
             <div className="p-4 space-y-3">
-              {truckFuels.map((fuel, i) => (
+              {truckFuels.map((fuel) => (
                 <div
-                  key={i}
-                  className="flex items-center justify-between p-5 rounded-xl border border-white/[0.04] hover:border-gold/20 hover:bg-gold/[0.03] transition-all duration-200 group"
+                  key={fuel.grade}
+                  className="flex items-center gap-4 p-5 rounded-xl border border-white/[0.04] hover:border-gold/20 hover:bg-gold/[0.03] transition-all duration-200"
                 >
-                  <div className="flex items-center gap-4">
-                    <div className="w-10 h-10 rounded-lg bg-gold/10 border border-gold/15 flex items-center justify-center flex-shrink-0">
-                      <span className="text-gold font-black text-xs">{fuel.octane}</span>
-                    </div>
-                    <div>
-                      <p className="text-white/80 font-medium text-sm">{fuel.name}</p>
-                      <p className="text-white/55 text-xs">per gallon</p>
-                    </div>
+                  <div className="w-11 h-11 rounded-lg bg-gold/10 border border-gold/15 flex items-center justify-center flex-shrink-0">
+                    <span className="text-gold font-black text-xs">{fuel.grade}</span>
                   </div>
-                  <div className="text-3xl md:text-4xl font-black text-gold font-display tracking-tight">
-                    {fuel.price}
-                  </div>
+                  <p className="text-white/80 font-medium text-sm">{fuel.name}</p>
                 </div>
               ))}
+              <div className="px-5 pt-1 pb-2">
+                <p className="text-white/40 text-xs leading-relaxed">
+                  High-flow diesel lanes with DEF right at the pump.
+                </p>
+              </div>
             </div>
           </div>
         </div>
 
-        {/* Footer note */}
+        {/* Pricing note */}
         <div className="text-center mt-10">
-          <div className="inline-flex items-center gap-2 text-white/55 text-sm">
-            <div className="w-1.5 h-1.5 rounded-full bg-sinclair-green animate-pulse" />
-            Prices updated regularly —{" "}
-            <a
-              href={`tel:${siteConfig.phone}`}
-              className="text-sinclair-green hover:text-sinclair-green-light transition-colors font-medium"
-            >
-              call for current rates
-            </a>
-          </div>
+          <a
+            href={`tel:${siteConfig.phone}`}
+            className="inline-flex items-center gap-3 border border-white/15 hover:border-sinclair-green/40 hover:bg-sinclair-green/[0.05] text-white/80 hover:text-white font-semibold px-6 py-3 rounded-xl transition-all duration-200 text-sm"
+          >
+            <Phone size={15} className="text-sinclair-green" />
+            Call for today&apos;s prices — {siteConfig.phone}
+          </a>
         </div>
       </div>
     </section>

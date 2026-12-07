@@ -18,6 +18,7 @@ import {
   Facebook,
   Instagram,
   Twitter,
+  CreditCard,
   type LucideIcon,
 } from "lucide-react";
 
@@ -41,6 +42,7 @@ const iconMap: Record<string, LucideIcon> = {
   facebook: Facebook,
   instagram: Instagram,
   twitter: Twitter,
+  "credit-card": CreditCard,
 };
 
 interface IconProps {

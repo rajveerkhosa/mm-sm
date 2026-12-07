@@ -27,20 +27,23 @@ export const siteConfig = {
     { day: "Monday - Sunday", hours: "Open 24 Hours" },
   ],
 
-  // Google Maps
-  mapsUrl: "https://share.google/WtBhVihSPRv4BcNU0",
+  // Google Maps — turn-by-turn directions straight to the plaza
+  mapsUrl:
+    "https://www.google.com/maps/dir/?api=1&destination=24574+W+Lerdo+Hwy%2C+Buttonwillow%2C+CA+93206",
 
-  // Fuel Pricing (update these regularly)
-  fuelPrices: {
-    car: {
-      unleaded: "$5.39", // 87 octane
-      premium: "$5.79",  // 91 octane
-      e85: "Call",       // E85 — call for current price
-    },
-    truck: {
-      diesel: "$6.37",
-      def: "$3.49",      // EDIT: Update regularly
-    },
+  // Fuel grades offered. Prices are deliberately not listed here — they move too
+  // often to keep accurate, and a stale number on the site costs more than it helps.
+  // E85 is called out because drivers phone in asking for it constantly.
+  fuelTypes: {
+    car: [
+      { name: "Regular Unleaded", grade: "87" },
+      { name: "Premium Unleaded", grade: "91+" },
+      { name: "E85 Flex Fuel", grade: "E85", highlight: true },
+    ],
+    truck: [
+      { name: "Ultra Low Sulfur Diesel", grade: "ULSD" },
+      { name: "Diesel Exhaust Fluid", grade: "DEF" },
+    ],
   },
 
   // Social Media
@@ -68,6 +71,11 @@ export const siteConfig = {
       icon: "truck",
     },
     {
+      name: "E85 Flex Fuel",
+      available: true,
+      icon: "fuel",
+    },
+    {
       name: "Showers Coming Soon",
       available: false,
       icon: "shower",
@@ -92,6 +100,11 @@ export const siteConfig = {
       available: true,
       icon: "droplet",
     },
+    {
+      name: "EBT Accepted",
+      available: true,
+      icon: "credit-card",
+    },
   ],
 
   // Truck Parking
@@ -105,6 +118,13 @@ export const siteConfig = {
       "Level parking spots",
     ],
   },
+
+  // Restaurant hours — the plaza itself is 24/7, the kitchens are not
+  restaurantHours: "11:00 AM – 9:00 PM Daily",
+  chestersHours: "5:00 AM – 10:00 PM Daily",
+
+  // Payment
+  acceptsEBT: true,
 
   // Food & Store
   store: {
@@ -129,8 +149,16 @@ export const siteConfig = {
       answer: "Yes! We have 20+ truck parking spaces available on a first-come, first-served basis. No reservation needed.",
     },
     {
+      question: "Do you have E85?",
+      answer: "Yes — we carry E85 flex fuel at the pump, along with 87 octane regular unleaded and 91 octane premium.",
+    },
+    {
       question: "What fuel do you offer?",
-      answer: "We offer 87 octane regular unleaded, 91 octane premium, E85, ultra low sulfur diesel, and DEF (Diesel Exhaust Fluid) at the pump.",
+      answer: "87 octane regular unleaded, 91 octane premium, E85 flex fuel, ultra low sulfur diesel, and DEF (Diesel Exhaust Fluid) at the pump. Call us for today's prices.",
+    },
+    {
+      question: "Do you accept EBT?",
+      answer: "Yes — we accept EBT / CalFresh on eligible items in the store, along with all major credit and debit cards and cash.",
     },
     {
       question: "Do you have showers?",
@@ -139,6 +167,10 @@ export const siteConfig = {
     {
       question: "What food do you have on-site?",
       answer: "We're proud to host Tandoori Nights for authentic Indian cuisine and Chester's Chicken for fresh fried chicken — both serving daily.",
+    },
+    {
+      question: "What time does the restaurant close?",
+      answer: "Tandoori Nights serves daily from 11:00 AM to 9:00 PM. The store, fuel, and parking stay open 24 hours.",
     },
   ],
 };

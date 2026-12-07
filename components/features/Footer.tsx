@@ -1,20 +1,21 @@
 import { siteConfig } from "@/config/site";
 import { MapPin, Phone, Clock, Mail, ArrowUpRight } from "lucide-react";
 
+// On-page anchors — each must match a section id rendered on the homepage.
 const quickLinks = [
-  { label: "Amenities",   href: "#amenities" },
-  { label: "Fuel Prices", href: "#fuel"      },
-  { label: "Truck Parking", href: "#parking" },
-  { label: "Restaurants",  href: "#restaurants" },
-  { label: "Photo Gallery", href: "#gallery" },
-  { label: "FAQ",         href: "#faq"       },
+  { label: "Amenities",     href: "/#amenities"   },
+  { label: "Fuel & E85",    href: "/#fuel"        },
+  { label: "Truck Parking", href: "/#parking"     },
+  { label: "Restaurants",   href: "/#restaurants" },
+  { label: "FAQ",           href: "/#faq"         },
 ];
 
 const pageLinks = [
-  { label: "Contact Us",   href: "/contact" },
-  { label: "Now Hiring",   href: "/jobs"    },
-  { label: "Amenities",    href: "/amenities" },
-  { label: "Accessibility", href: "/accessibility" },
+  { label: "Tandoori Nights", href: "/tandoori-nights" },
+  { label: "Contact Us",      href: "/contact"         },
+  { label: "Now Hiring",      href: "/jobs"            },
+  { label: "All Amenities",   href: "/amenities"       },
+  { label: "Accessibility",   href: "/accessibility"   },
 ];
 
 export function Footer() {
@@ -60,9 +61,12 @@ export function Footer() {
                 <Mail size={14} className="text-sinclair-green flex-shrink-0" />
                 {siteConfig.email}
               </a>
-              <div className="flex items-center gap-2.5 text-sm">
-                <Clock size={14} className="text-sinclair-green flex-shrink-0" />
-                <span className="text-white/55">Open 24 Hours</span>
+              <div className="flex items-start gap-2.5 text-sm">
+                <Clock size={14} className="text-sinclair-green mt-0.5 flex-shrink-0" />
+                <div>
+                  <p className="text-white/55 leading-snug">Open 24 Hours</p>
+                  <p className="text-white/40 text-xs">Kitchen {siteConfig.restaurantHours}</p>
+                </div>
               </div>
             </div>
           </div>
@@ -101,9 +105,12 @@ export function Footer() {
               ))}
             </ul>
 
-            <div className="mt-8 pt-6 border-t border-white/[0.06]">
+            <div className="mt-8 pt-6 border-t border-white/[0.06] space-y-3">
               <p className="text-white/55 text-xs leading-relaxed">
                 Sinclair Authorized<br />Fuel Partner
+              </p>
+              <p className="text-white/55 text-xs leading-relaxed">
+                EBT / CalFresh Accepted
               </p>
             </div>
           </div>

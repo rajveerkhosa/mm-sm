@@ -11,7 +11,9 @@ html, body {
   font-family: 'Changa', sans-serif;
   background: #fff;
   color: #222;
-  overflow-x: hidden;
+  /* `clip` not `hidden`: overflow-x:hidden makes these scroll containers,
+     which silently breaks position:sticky on the navbar and category tabs. */
+  overflow-x: clip;
 }
 
 img { max-width: 100%; }
@@ -29,6 +31,11 @@ a:hover { text-decoration: none; }
   margin-bottom: 0;
   min-height: 64px;
   box-shadow: 0 1px 6px rgba(0,0,0,0.08);
+  /* Pinned so the Tandoori Nights logo stays on screen while scrolling.
+     Must out-rank .menu-tabs-outer (z-index 100), which sticks just below it. */
+  position: sticky;
+  top: 0;
+  z-index: 110;
 }
 
 /* Logo — always in navbar-header */
@@ -438,7 +445,8 @@ a:hover { text-decoration: none; }
 /* ── Sticky outer wrapper (sticky container) + scroll hint ── */
 .menu-tabs-outer {
   position: sticky;
-  top: 68px;
+  /* sits flush under the pinned navbar (64px + 1px border) */
+  top: 65px;
   z-index: 100;
 }
 /* Right-edge fade hint — always present, strongest on mobile */
@@ -487,6 +495,28 @@ a:hover { text-decoration: none; }
   color: #999;
   margin: 0;
 }
+.menu-page-header p.menu-hours-line {
+  margin-top: 12px;
+  color: #8b0000;
+  letter-spacing: 0.1em;
+  font-size: 14px;
+}
+.menu-page-header p.menu-hours-line a { color: #8b0000; }
+.menu-page-header p.menu-hours-line a:hover { text-decoration: underline; }
+.menu-page-header p.menu-hours-line .fa { margin-right: 6px; }
+
+/* Closing note under the last category */
+.menu-footnote {
+  border-top: 2px solid #eee;
+  margin-top: 36px;
+  padding: 24px 0 8px;
+  text-align: center;
+  font-family: 'Changa', sans-serif;
+}
+.menu-footnote p { font-size: 14px; color: #666; line-height: 1.7; margin: 0 0 8px; }
+.menu-footnote a { color: #8b0000; }
+.menu-footnote a:hover { text-decoration: underline; }
+.menu-photo-credit { font-size: 12px !important; color: #aaa !important; }
 
 .menu-tabs-wrap {
   background: #222;
@@ -550,8 +580,10 @@ a:hover { text-decoration: none; }
 
 .menu-items {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  /* wide enough that name + description don't wrap into tall, ragged cards */
+  grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
   gap: 12px;
+  align-items: stretch;
 }
 
 .menu-item {
@@ -565,6 +597,7 @@ a:hover { text-decoration: none; }
   gap: 14px;
   transition: box-shadow 0.2s;
   border-radius: 0 3px 3px 0;
+  min-height: 102px;
 }
 .menu-item:hover { box-shadow: 0 2px 10px rgba(0,0,0,0.08); }
 
@@ -581,8 +614,9 @@ a:hover { text-decoration: none; }
 .menu-item-info { flex: 1; min-width: 0; }
 
 @media (max-width: 767px) {
+  .menu-items { grid-template-columns: 1fr; }
   .menu-item-photo { width: 64px; height: 64px; }
-  .menu-item { gap: 10px; padding: 10px 12px; }
+  .menu-item { gap: 10px; padding: 10px 12px; min-height: 0; }
 }
 
 .menu-item-name {
@@ -759,6 +793,17 @@ a:hover { text-decoration: none; }
   padding: 14px 18px;
   background: #fff;
   border-top: 2px solid #8b0000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+#dish-modal-price {
+  font-family: 'Changa', sans-serif;
+  font-weight: 800;
+  font-size: 1.1rem;
+  color: #8b0000;
+  white-space: nowrap;
 }
 #dish-modal-name {
   font-family: 'Changa', sans-serif;
@@ -846,12 +891,18 @@ footer {
     margin: 0;
     float: none;
   }
-  /* Dropdown menu */
+  /* Dropdown menu — overlays the page so the pinned bar stays 56px tall */
   .navbar.fill-white .navbar-collapse {
     background: #fff;
     border-top: 2px solid #8b0000;
     box-shadow: 0 4px 12px rgba(0,0,0,0.1);
     padding: 0;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    max-height: calc(100vh - 56px);
+    overflow-y: auto;
   }
   .navbar.fill-white .navbar-nav { margin: 0; }
   .navbar.fill-white .navbar-nav > li > a {

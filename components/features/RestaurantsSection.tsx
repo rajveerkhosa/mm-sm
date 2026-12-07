@@ -24,8 +24,8 @@ export function RestaurantsSection() {
           <div className="lg:col-span-3 relative order-2 lg:order-1">
             <div className="relative aspect-[4/3] rounded-3xl overflow-hidden">
               <Image
-                src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=1400&q=85&fit=crop"
-                alt="Authentic Indian dishes from Tandoori Nights"
+                src="/restaurants/tandoori-nights.jpg"
+                alt="Butter chicken and fresh naan from Tandoori Nights"
                 fill
                 className="object-cover"
                 sizes="(min-width: 1024px) 60vw, 100vw"
@@ -94,7 +94,7 @@ export function RestaurantsSection() {
               </a>
               <div className="flex items-center gap-3 text-white/55 text-xs uppercase tracking-widest">
                 <Clock size={13} className="text-sinclair-red" />
-                Open daily inside the plaza
+                Daily {siteConfig.restaurantHours.replace(" Daily", "")}
               </div>
             </div>
           </div>
@@ -128,24 +128,25 @@ export function RestaurantsSection() {
             </ul>
 
             <div className="flex items-center gap-3 text-white/55 text-xs uppercase tracking-widest">
-              <Drumstick size={13} className="text-gold" />
-              Always cooked fresh
+              <Clock size={13} className="text-gold" />
+              Daily {siteConfig.chestersHours.replace(" Daily", "")}
             </div>
           </div>
 
           <div className="lg:col-span-3 relative">
-            <div className="relative aspect-[4/3] rounded-3xl overflow-hidden">
+            {/* Official product shot is a cutout on white, so this card runs light —
+                no dark gradient, and the caption flips to dark text. */}
+            <div className="relative aspect-[4/3] rounded-3xl overflow-hidden bg-white">
               <Image
-                src="https://images.unsplash.com/photo-1562967914-608f82629710?w=1400&q=85&fit=crop"
-                alt="Fresh fried chicken from Chester's Chicken"
+                src="/restaurants/chesters-chicken.jpg"
+                alt="Hand-breaded fried chicken and a biscuit in a Chester's Chicken box"
                 fill
-                className="object-cover"
+                className="object-contain"
                 sizes="(min-width: 1024px) 60vw, 100vw"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-midnight/80 via-transparent to-transparent" />
 
               <div className="absolute top-6 left-6">
-                <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gold/95 backdrop-blur-md">
+                <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gold shadow-sm">
                   <Drumstick size={12} className="text-midnight" />
                   <span className="text-midnight text-[11px] font-bold uppercase tracking-[0.2em]">
                     Fried Fresh
@@ -154,7 +155,7 @@ export function RestaurantsSection() {
               </div>
 
               <div className="absolute bottom-6 left-6 right-6">
-                <div className="glass rounded-2xl px-5 py-4 flex items-center justify-between gap-4">
+                <div className="rounded-2xl px-5 py-4 flex items-center justify-between gap-4 bg-midnight/85 backdrop-blur-md">
                   <div>
                     <p className="text-white font-bold text-base">Chester&apos;s Chicken</p>
                     <p className="text-white/55 text-xs">Famous Fried Chicken</p>
@@ -170,9 +171,19 @@ export function RestaurantsSection() {
 
         {/* Hours strip */}
         <div className="mt-16 md:mt-20 pt-10 border-t border-white/[0.06] flex flex-col sm:flex-row items-center justify-between gap-6">
-          <div>
-            <p className="text-white/55 text-xs uppercase tracking-widest mb-1">Hours of operation</p>
-            <p className="text-white font-bold text-lg">Open 24 Hours / 7 Days</p>
+          <div className="flex flex-col sm:flex-row gap-6 sm:gap-10">
+            <div>
+              <p className="text-white/55 text-xs uppercase tracking-widest mb-1">Tandoori Nights</p>
+              <p className="text-white font-bold text-lg">{siteConfig.restaurantHours.replace(" Daily", "")}</p>
+            </div>
+            <div>
+              <p className="text-white/55 text-xs uppercase tracking-widest mb-1">Chester&apos;s Chicken</p>
+              <p className="text-white font-bold text-lg">{siteConfig.chestersHours.replace(" Daily", "")}</p>
+            </div>
+            <div>
+              <p className="text-white/55 text-xs uppercase tracking-widest mb-1">Fuel &amp; Store</p>
+              <p className="text-white font-bold text-lg">Open 24 Hours</p>
+            </div>
           </div>
           <a
             href={`tel:${siteConfig.phone}`}

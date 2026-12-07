@@ -6,7 +6,7 @@ import { cn } from "@/lib/utils";
 
 const links = [
   { label: "Amenities", href: "#amenities" },
-  { label: "Fuel Prices", href: "#fuel" },
+  { label: "Fuel & E85", href: "#fuel" },
   { label: "Parking", href: "#parking" },
   { label: "Restaurants", href: "#restaurants" },
   { label: "Jobs", href: "/jobs" },
@@ -89,7 +89,7 @@ export function Navbar() {
             {/* Emphasized Tandoori Nights link */}
             <a
               href="/tandoori-nights"
-              aria-label="Tandoori Nights — Indian restaurant inside the plaza (new)"
+              aria-label="Tandoori Nights — Indian restaurant inside the plaza"
               className="group relative inline-flex items-center gap-2 px-4 py-2 rounded-lg overflow-hidden transition-all duration-300"
             >
               <span aria-hidden="true" className="absolute inset-0 bg-gradient-to-r from-sinclair-red/90 to-sinclair-red rounded-lg" />
@@ -97,9 +97,6 @@ export function Navbar() {
               <Flame aria-hidden="true" size={13} className="relative text-white animate-pulse" />
               <span className="relative text-white font-bold text-sm tracking-wide">
                 Tandoori Nights
-              </span>
-              <span aria-hidden="true" className="relative inline-flex items-center px-1.5 py-0.5 rounded-full bg-white/25 text-white text-[9px] font-bold uppercase tracking-widest">
-                New
               </span>
             </a>
           </nav>
@@ -138,15 +135,10 @@ export function Navbar() {
           <a
             href="/tandoori-nights"
             onClick={() => setOpen(false)}
-            className="flex items-center justify-between gap-2 px-4 py-3 rounded-lg bg-gradient-to-r from-sinclair-red to-sinclair-red/80 text-white font-bold text-sm shadow-lg shadow-sinclair-red/20"
+            className="flex items-center gap-2 px-4 py-3 rounded-lg bg-gradient-to-r from-sinclair-red to-sinclair-red/80 text-white font-bold text-sm shadow-lg shadow-sinclair-red/20"
           >
-            <span className="flex items-center gap-2">
-              <Flame aria-hidden="true" size={15} />
-              Tandoori Nights
-            </span>
-            <span aria-hidden="true" className="inline-flex items-center px-2 py-0.5 rounded-full bg-white/25 text-white text-[9px] font-bold uppercase tracking-widest">
-              New
-            </span>
+            <Flame aria-hidden="true" size={15} />
+            Tandoori Nights
           </a>
 
           {links.map((link) => (
