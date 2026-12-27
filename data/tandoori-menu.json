@@ -1,0 +1,462 @@
+{
+  "_comment": "Single source of truth for the Tandoori Nights menu. Edit prices, items and descriptions here — the site renders from this file.",
+  "currency": "USD",
+  "categories": [
+    {
+      "id": "appetizers",
+      "title": "Appetizers",
+      "subtitle": "Fresh from the fryer & the tandoor",
+      "items": [
+        {
+          "name": "Samosa (2 pcs)",
+          "description": "Crispy pastry stuffed with spiced potatoes and peas",
+          "price": "$5.99",
+          "image": "samosa.jpg",
+          "vegetarian": true,
+          "vegan": false
+        },
+        {
+          "name": "Samosa Chaat",
+          "description": "Crushed samosa topped with chole, yogurt, chutneys and sev",
+          "price": "$7.99",
+          "image": "samosa-chaat.jpg",
+          "vegetarian": true,
+          "vegan": false
+        },
+        {
+          "name": "Veg Pakora",
+          "description": "Onion and vegetable fritters in a seasoned chickpea batter",
+          "price": "$5.99",
+          "image": "veg-pakora.jpg",
+          "vegetarian": true,
+          "vegan": true
+        },
+        {
+          "name": "Paneer Pakora (5 pcs)",
+          "description": "Cottage cheese fritters in a seasoned chickpea batter",
+          "price": "$6.99",
+          "image": "paneer-pakora.jpg",
+          "vegetarian": true,
+          "vegan": false
+        },
+        {
+          "name": "Fish Pakora",
+          "description": "Tender fish pieces in a crispy spiced chickpea batter",
+          "price": "$9.99",
+          "image": "fish-pakora.jpg",
+          "vegetarian": false,
+          "vegan": false
+        },
+        {
+          "name": "Tandoori Wings (6 pcs)",
+          "description": "Wings marinated in yogurt and tandoori spices, fired in the clay oven",
+          "price": "$10.99",
+          "image": "tandoori-wings.jpg",
+          "vegetarian": false,
+          "vegan": false
+        },
+        {
+          "name": "Chicken Tikka",
+          "description": "Boneless chicken marinated in spiced yogurt, grilled to perfection",
+          "price": "$11.99",
+          "image": "chicken-tikka.jpg",
+          "vegetarian": false,
+          "vegan": false
+        },
+        {
+          "name": "Tandoori Chicken (4 pcs)",
+          "description": "Bone-in chicken marinated in yogurt and tandoori spices",
+          "price": "$12.99",
+          "image": "tandoori-chicken.jpg",
+          "vegetarian": false,
+          "vegan": false
+        },
+        {
+          "name": "Tandoori Chicken (8 pcs)",
+          "description": "Full order — great for sharing or taking on the road",
+          "price": "$19.99",
+          "image": "tandoori-chicken-8.jpg",
+          "vegetarian": false,
+          "vegan": false
+        }
+      ]
+    },
+    {
+      "id": "combos",
+      "title": "Combos & Deals",
+      "subtitle": "Best value on the lot",
+      "items": [
+        {
+          "name": "Tea + Samosa Combo",
+          "description": "Hot chai with a fresh samosa",
+          "price": "$4.99",
+          "image": "tea-samosa.jpg",
+          "vegetarian": true,
+          "vegan": false
+        },
+        {
+          "name": "Tea + Pakora Combo",
+          "description": "Hot chai with a plate of fresh pakoras",
+          "price": "$4.99",
+          "image": "tea-pakora.jpg",
+          "vegetarian": true,
+          "vegan": false
+        },
+        {
+          "name": "Poori Cholle",
+          "description": "Puffed fried bread with spiced chickpea curry, onion and pickle",
+          "price": "$9.99",
+          "image": "poori-cholle.jpg",
+          "vegetarian": true,
+          "vegan": false
+        },
+        {
+          "name": "Veg Combo Meal",
+          "description": "Rice, 2 veg entrées, and 1 naan or 2 rotis",
+          "price": "$13.99",
+          "image": "veg-combo.jpg",
+          "vegetarian": true,
+          "vegan": false
+        },
+        {
+          "name": "Non-Veg Combo Meal",
+          "description": "Rice, 2 entrées, and 1 naan or 2 rotis",
+          "price": "$16.99",
+          "image": "nonveg-combo.jpg",
+          "vegetarian": false,
+          "vegan": false
+        }
+      ]
+    },
+    {
+      "id": "veg",
+      "title": "Veg Entrées",
+      "subtitle": "Add rice or bread on the side",
+      "items": [
+        {
+          "name": "Chana Masala",
+          "description": "Hearty chickpea curry with a bold, tangy tomato-onion base",
+          "price": "$12.99",
+          "image": "chana-masala.jpg",
+          "vegetarian": true,
+          "vegan": true
+        },
+        {
+          "name": "Daal Makhni",
+          "description": "Slow-cooked black lentils in a rich, buttery tomato gravy",
+          "price": "$12.99",
+          "image": "dal-makhani.jpg",
+          "vegetarian": true,
+          "vegan": false
+        },
+        {
+          "name": "Bengan Bhartha",
+          "description": "Smoky roasted eggplant mashed with tomatoes and spices",
+          "price": "$12.99",
+          "image": "baingan-bharta.jpg",
+          "vegetarian": true,
+          "vegan": true
+        },
+        {
+          "name": "Saag",
+          "description": "Punjabi-style mustard greens and spinach, slow-cooked with ginger and garlic",
+          "price": "$12.99",
+          "image": "saag.jpg",
+          "vegetarian": true,
+          "vegan": false
+        },
+        {
+          "name": "Saag Paneer",
+          "description": "Cottage cheese simmered in spiced mustard greens and spinach",
+          "price": "$13.99",
+          "image": "saag-paneer.jpg",
+          "vegetarian": true,
+          "vegan": false
+        },
+        {
+          "name": "Shahi Paneer",
+          "description": "Cottage cheese in a rich, creamy tomato-cashew sauce",
+          "price": "$13.99",
+          "image": "shahi-paneer.jpg",
+          "vegetarian": true,
+          "vegan": false
+        },
+        {
+          "name": "Palak Paneer",
+          "description": "Cottage cheese in a smooth, lightly spiced spinach sauce",
+          "price": "$13.99",
+          "image": "palak-paneer.jpg",
+          "vegetarian": true,
+          "vegan": false
+        },
+        {
+          "name": "Paneer Tikka Masala",
+          "description": "Grilled paneer in a smoky, spiced tomato-onion gravy",
+          "price": "$13.99",
+          "image": "paneer-tikka-masala.jpg",
+          "vegetarian": true,
+          "vegan": false
+        }
+      ]
+    },
+    {
+      "id": "nonveg",
+      "title": "Non-Veg Entrées",
+      "subtitle": "Add rice or bread on the side",
+      "items": [
+        {
+          "name": "Chicken Tikka Masala",
+          "description": "Grilled chicken in a smoky, richly spiced tomato-cream gravy",
+          "price": "$14.99",
+          "image": "chicken-tikka-masala.jpg",
+          "vegetarian": false,
+          "vegan": false
+        },
+        {
+          "name": "Karahi Chicken",
+          "description": "Chicken with peppers and tomato in a robust karahi masala",
+          "price": "$14.99",
+          "image": "karahi-chicken.jpg",
+          "vegetarian": false,
+          "vegan": false
+        },
+        {
+          "name": "Chicken Korma",
+          "description": "Chicken in a mild, fragrant cashew and cream sauce",
+          "price": "$14.99",
+          "image": "chicken-korma.jpg",
+          "vegetarian": false,
+          "vegan": false
+        },
+        {
+          "name": "Saag Chicken",
+          "description": "Tender chicken simmered in spiced mustard greens and spinach",
+          "price": "$14.99",
+          "image": "saag-chicken.jpg",
+          "vegetarian": false,
+          "vegan": false
+        },
+        {
+          "name": "Butter Chicken",
+          "description": "Tender chicken in a velvety butter tomato cream sauce",
+          "price": "$15.99",
+          "image": "butter-chicken.jpg",
+          "vegetarian": false,
+          "vegan": false
+        },
+        {
+          "name": "Goat Curry",
+          "description": "Bone-in goat slow-cooked in a robust, fragrant masala",
+          "price": "$15.99",
+          "image": "goat-curry.jpg",
+          "vegetarian": false,
+          "vegan": false
+        },
+        {
+          "name": "Chicken Biryani",
+          "description": "Aromatic basmati rice slow-cooked with spiced chicken",
+          "price": "$15.99",
+          "image": "chicken-biryani.jpg",
+          "vegetarian": false,
+          "vegan": false
+        },
+        {
+          "name": "Goat Biryani",
+          "description": "Fragrant basmati rice layered with tender spiced goat",
+          "price": "$16.99",
+          "image": "goat-biryani.jpg",
+          "vegetarian": false,
+          "vegan": false
+        }
+      ]
+    },
+    {
+      "id": "bowls",
+      "title": "Bowls",
+      "subtitle": "Half rice, half entrée in one bowl — any entrée, one price",
+      "items": [
+        {
+          "name": "Veg Bowl",
+          "description": "Rice plus any veg entrée — chana, daal, saag, bhartha or paneer",
+          "price": "$9.99",
+          "image": "veg-bowl.jpg",
+          "vegetarian": true,
+          "vegan": false
+        },
+        {
+          "name": "Chicken Bowl",
+          "description": "Rice plus any chicken entrée — butter chicken, tikka masala, karahi, korma or saag",
+          "price": "$9.99",
+          "image": "chicken-bowl.jpg",
+          "vegetarian": false,
+          "vegan": false
+        }
+      ]
+    },
+    {
+      "id": "wraps",
+      "title": "Wraps",
+      "subtitle": "Rolled in fresh tandoor bread — the easiest thing to eat one-handed",
+      "items": [
+        {
+          "name": "Chicken Wrap",
+          "description": "Spiced chicken with crisp onions, lettuce and mint chutney",
+          "price": "$11.99",
+          "image": "wrap-chicken.jpg",
+          "vegetarian": false,
+          "vegan": false
+        },
+        {
+          "name": "Veg Paneer Wrap",
+          "description": "Grilled paneer with onions, peppers and mint chutney",
+          "price": "$11.99",
+          "image": "paneer-wrap.jpg",
+          "vegetarian": true,
+          "vegan": false
+        }
+      ]
+    },
+    {
+      "id": "bread",
+      "title": "Breads & Sides",
+      "subtitle": "Breads baked to order",
+      "items": [
+        {
+          "name": "Tava Roti",
+          "description": "Whole wheat flatbread cooked on the griddle",
+          "price": "$1.49",
+          "image": "tava-roti.jpg",
+          "vegetarian": true,
+          "vegan": true
+        },
+        {
+          "name": "Tandoori Roti",
+          "description": "Whole wheat flatbread baked in the clay oven",
+          "price": "$1.99",
+          "image": "tandoori-roti.jpg",
+          "vegetarian": true,
+          "vegan": true
+        },
+        {
+          "name": "Plain Naan",
+          "description": "Classic soft leavened flatbread from the tandoor",
+          "price": "$2.49",
+          "image": "naan.jpg",
+          "vegetarian": true,
+          "vegan": false
+        },
+        {
+          "name": "Butter Naan",
+          "description": "Soft tandoor naan brushed with butter",
+          "price": "$2.99",
+          "image": "butter-naan.jpg",
+          "vegetarian": true,
+          "vegan": false
+        },
+        {
+          "name": "Garlic Naan",
+          "description": "Naan topped with fresh garlic and herbs",
+          "price": "$3.49",
+          "image": "garlic-naan.jpg",
+          "vegetarian": true,
+          "vegan": false
+        },
+        {
+          "name": "Parantha (Mixed)",
+          "description": "Layered stuffed flatbreads, mixed order",
+          "price": "$6.99",
+          "image": "paratha.jpg",
+          "vegetarian": true,
+          "vegan": false
+        },
+        {
+          "name": "Side of Rice",
+          "description": "Steamed basmati rice",
+          "price": "$2.99",
+          "image": "rice.jpg",
+          "vegetarian": true,
+          "vegan": true
+        },
+        {
+          "name": "Mint Chutney",
+          "description": "Fresh mint and coriander chutney — just ask",
+          "price": "",
+          "image": "mint-chutney.jpg",
+          "vegetarian": true,
+          "vegan": true
+        },
+        {
+          "name": "Tamarind Chutney",
+          "description": "Sweet and tangy tamarind sauce — just ask",
+          "price": "",
+          "image": "tamarind-chutney.jpg",
+          "vegetarian": true,
+          "vegan": true
+        },
+        {
+          "name": "Raita",
+          "description": "Chilled yogurt with cucumber and cumin — just ask",
+          "price": "",
+          "image": "raita.jpg",
+          "vegetarian": true,
+          "vegan": false
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "title": "Desserts & Drinks",
+      "subtitle": "Chai brewed fresh all day",
+      "items": [
+        {
+          "name": "Gulab Jamun (2 pcs)",
+          "description": "Soft milk-solid dumplings soaked in rose-cardamom syrup",
+          "price": "$2.99",
+          "image": "gulab-jamun.jpg",
+          "vegetarian": true,
+          "vegan": false
+        },
+        {
+          "name": "Chai",
+          "description": "Hot Punjabi-style chai brewed fresh with milk all day",
+          "price": "$2.99",
+          "image": "chai.jpg",
+          "vegetarian": true,
+          "vegan": false
+        },
+        {
+          "name": "Lassi (Sweet or Salted)",
+          "description": "Chilled churned yogurt drink",
+          "price": "$3.99",
+          "image": "lassi.jpg",
+          "vegetarian": true,
+          "vegan": false
+        },
+        {
+          "name": "Mango Lassi",
+          "description": "Chilled yogurt drink blended with sweet mango",
+          "price": "$4.99",
+          "image": "mango-lassi.jpg",
+          "vegetarian": true,
+          "vegan": false
+        },
+        {
+          "name": "Soft Drinks & Cold Beverages",
+          "description": "Fountain, cans, bottles, energy drinks, water, coffee — full selection from the travel plaza store",
+          "price": "",
+          "image": null,
+          "vegetarian": false,
+          "vegan": false
+        },
+        {
+          "name": "Beer & Alcoholic Beverages",
+          "description": "Available in the travel plaza store. Must be 21+ with valid ID.",
+          "price": "",
+          "image": null,
+          "vegetarian": false,
+          "vegan": false
+        }
+      ]
+    }
+  ]
+}

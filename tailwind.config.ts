@@ -60,6 +60,37 @@ const config: Config = {
           light:   "#2d3a4f",
           dark:    "#0f1520",
         },
+        // ── Tandoori Nights subsite ("Tandoor Char") ───────────────────
+        // Named by ROLE, not by colour, so the whole subsite can be re-themed
+        // by changing values here rather than editing classes in twelve files.
+        //
+        // The page is neutral paper with near-black text: at 16.3:1 it is simply
+        // easier to read than light-on-dark, and the food photography — all of
+        // it shot on dark wood — has far more punch against paper than it did
+        // against another dark surface. Hero and footer stay dark so the page
+        // still opens and closes with some drama.
+        //
+        // Every pair below is WCAG AA at body size; see the contrast table in
+        // the redesign notes.
+        tandoor: {
+          // Light surfaces — the body of every page
+          page:    "#F7F6F3", // neutral paper — warm-grey, deliberately not peach
+          raised:  "#EDEBE6", // alternating bands and cards
+          line:    "#DFDCD5", // hairline rules
+          ink:     "#1A1917", // primary text            16.26:1 on page
+          muted:   "#5F5C56", // secondary text           6.17:1 on page
+          accent:  "#A62E17", // prices, links, buttons   6.42:1 on page
+          accentHv:"#86230F", // hover for the above
+          brass:   "#7E6520", // vegetarian tags only     5.15:1 on page
+
+          // Dark surfaces — hero, footer, lightbox
+          dark:      "#16120F",
+          darkRaise: "#221C17",
+          darkLine:  "#332A22",
+          onDark:    "#F7F2EA", // 16.71:1 on dark
+          onDarkMut: "#A79A8B", //  6.77:1 on dark
+          accentLt:  "#F2663A", //  5.98:1 on dark
+        },
         cream:      "#FFF8F0",
         sand:       "#F5EDE3",
         charcoal:   "#2B2B2B",
@@ -68,6 +99,7 @@ const config: Config = {
       fontFamily: {
         sans:    ["var(--font-inter)", "system-ui", "sans-serif"],
         display: ["var(--font-outfit)", "system-ui", "sans-serif"],
+        tandoor: ["var(--font-cormorant)", "Georgia", "serif"],
       },
       boxShadow: {
         sinclair:      "0 4px 24px 0 rgba(0, 196, 106, 0.18)",

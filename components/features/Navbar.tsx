@@ -1,5 +1,6 @@
 "use client";
 import { useState, useEffect } from "react";
+import { usePathname } from "next/navigation";
 import { siteConfig } from "@/config/site";
 import { Phone, Menu, X, Flame } from "lucide-react";
 import { cn } from "@/lib/utils";
@@ -13,6 +14,7 @@ const links = [
 ];
 
 export function Navbar() {
+  const pathname = usePathname();
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
 
@@ -34,6 +36,11 @@ export function Navbar() {
       window.removeEventListener("resize", onResize);
     };
   }, [open]);
+
+  // The Tandoori Nights subsite carries its own navigation and a different
+  // visual identity; the plaza header would fight it. Bail out after the hooks
+  // so hook order never changes between routes.
+  if (pathname?.startsWith("/tandoori-nights")) return null;
 
   return (
     <header

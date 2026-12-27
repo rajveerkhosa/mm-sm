@@ -1,0 +1,5 @@
+# Full-resolution photography masters. They live in the repo so they can be
+# downloaded and reused for print, signage and social, but the site serves the
+# derived copies in public/ — uploading 65MB of masters on every deploy would
+# only slow builds down.
+brand-assets/
