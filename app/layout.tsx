@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Inter, Outfit } from "next/font/google";
 import "./globals.css";
-import { siteConfig } from "@/config/site";
+import { siteConfig, SITE_URL } from "@/config/site";
 import { Navbar } from "@/components/features/Navbar";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
@@ -15,7 +15,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://lerdotravelcenter.com"),
+  metadataBase: new URL(SITE_URL),
   title: `${siteConfig.name} - Truck Stop in ${siteConfig.address.city}, CA`,
   description: `${siteConfig.name} offers 24/7 diesel fuel, truck parking, and amenities for professional drivers at I-5 & Lerdo Hwy in ${siteConfig.address.city}, California. Home of Tandoori Nights authentic Indian cuisine and Chester's Chicken.`,
   keywords: [
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://lerdotravelcenter.com",
+    url: SITE_URL,
     title: siteConfig.name,
     description: siteConfig.tagline,
     siteName: siteConfig.name,
@@ -63,11 +63,11 @@ export default function RootLayout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "LocalBusiness",
-              "@id": "https://lerdotravelcenter.com",
+              "@id": SITE_URL,
               name: siteConfig.name,
               alternateName: siteConfig.alternativeName,
               description: siteConfig.tagline,
-              url: "https://lerdotravelcenter.com",
+              url: SITE_URL,
               telephone: siteConfig.phone,
               email: siteConfig.email,
               address: {
@@ -95,6 +95,20 @@ export default function RootLayout({
                 name: amenity.name,
                 value: amenity.available,
               })),
+              // Name the restaurants as departments so search engines and AI
+              // assistants can resolve "Indian food at Lerdo" to an actual
+              // entity instead of guessing from body copy. The Restaurant node
+              // itself is emitted by the subsite layout and referenced by @id,
+              // so the two never contradict each other.
+              department: [
+                {
+                  "@type": "Restaurant",
+                  "@id": `${SITE_URL}/tandoori-nights#restaurant`,
+                  name: "Tandoori Nights",
+                  servesCuisine: ["Indian", "Punjabi"],
+                  url: `${SITE_URL}/tandoori-nights`,
+                },
+              ],
             }),
           }}
         />

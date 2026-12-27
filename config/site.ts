@@ -1,3 +1,14 @@
+/**
+ * The canonical origin for the whole site, with no trailing slash.
+ *
+ * Hard-won: robots.txt and sitemap.xml previously hard-coded
+ * "https://lerdotravelplaza.com", which does not resolve. Search engines were
+ * being handed a dead host for months. Every absolute URL — metadata, sitemap,
+ * robots, JSON-LD — must come from this constant so one wrong string cannot
+ * desync them again.
+ */
+export const SITE_URL = "https://lerdotravelcenter.com";
+
 export const siteConfig = {
   // Brand Information
   name: "Lerdo Travel Plaza",
