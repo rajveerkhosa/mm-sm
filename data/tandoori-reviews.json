@@ -1,0 +1,40 @@
+{
+  "listing": {
+    "rating": 4.9,
+    "count": 55,
+    "url": "https://www.google.com/maps/place/?q=place_id:ChIJNRj-on8H64ARorTg6uhWUGI",
+    "capturedOn": "2027-01-01"
+  },
+  "reviews": [
+    {
+      "name": "Sri Velagapudi",
+      "rating": 5,
+      "text": "This is the best indian food between LA and Northern California, super fresh and homemade. Highly recommend to stop by"
+    },
+    {
+      "name": "Sukh R",
+      "rating": 5,
+      "text": "honestly mind blown. The samosas were amazing, the butter chicken was incredible, and everything tasted so fresh. It really had that farm to table feel. Definitely coming back"
+    },
+    {
+      "name": "Jennifer Sylvester",
+      "rating": 5,
+      "text": "Delicious, freshly made Indian food for less than a fast-food value meal. I sampled the entire menu and was not disappointed in anything. Don’t miss the crunchy hot samosas with house-made sauces and complimentary frothy chai. I will definitely come back."
+    },
+    {
+      "name": "Amanda Lim",
+      "rating": 5,
+      "text": "It’s 5000 degrees outside and in the middle of nowhere, but we decided to stop on our roadtrip from LA to SF and found shockingly good goat biryani, garlic naan and samosas. The person who took our order also provided excellent customer service. 10/10 would stop again."
+    },
+    {
+      "name": "Megan Kendall",
+      "rating": 5,
+      "text": "Such delicious home made Indian food! The staff were so kind- letting us sample to make sure spice level was okay, checking on us, etc. And very reasonable prices for such incredible food, especially given the large portion sizes! This is a must stop, whether you need gas or not!"
+    },
+    {
+      "name": "Arshdeep Dhillon",
+      "rating": 5,
+      "text": "Really good Indian food, especially for a restaurant at a truck stop. Food was fresh, full of flavor and tasted just like home cooked Punjabi food. Portions are good and prices are reasonable. Staff was friendly and service was great. It’s not easy to find good Indian food while traveling, so this place is definitely worth stopping at. Highly recommend!"
+    }
+  ]
+}
