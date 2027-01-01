@@ -40,7 +40,7 @@ export function PhotoGallery() {
         {/* Header */}
         <div className="mb-14">
           <p className="text-sinclair-green text-[11px] font-semibold uppercase tracking-[0.25em] mb-4">Gallery</p>
-          <h2 className="text-white">See the Plaza</h2>
+          <h2 className="text-white">See the Travel Center</h2>
         </div>
 
         {/* Bento grid */}

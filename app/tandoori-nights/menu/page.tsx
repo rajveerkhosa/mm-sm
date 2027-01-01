@@ -8,7 +8,7 @@ import { SectionLabel } from "@/components/tandoori/SectionLabel";
 export const metadata: Metadata = {
   title: "Menu",
   description:
-    "The full Tandoori Nights menu — butter chicken, biryani, tandoori wings, paneer, fresh naan and more, with prices. Inside Lerdo Travel Plaza off I-5 in Buttonwillow, CA.",
+    "The full Tandoori Nights menu — butter chicken, biryani, tandoori wings, paneer, fresh naan and more, with prices. Inside Lerdo Travel Center Sinclair off I-5 in Buttonwillow, CA.",
   alternates: { canonical: "/tandoori-nights/menu" },
 };
 

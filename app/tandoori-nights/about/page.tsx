@@ -9,7 +9,7 @@ import { SectionLabel } from "@/components/tandoori/SectionLabel";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Tandoori Nights cooks Punjabi and North Indian food inside Lerdo Travel Plaza in Buttonwillow, California — one minute off Interstate 5. Open daily 11am–9pm.",
+    "Tandoori Nights cooks Punjabi and North Indian food inside Lerdo Travel Center Sinclair in Buttonwillow, California — one minute off Interstate 5. Open daily 11am–9pm.",
   alternates: { canonical: "/tandoori-nights/about" },
 };
 

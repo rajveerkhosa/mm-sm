@@ -5,7 +5,7 @@ import { Check, Phone, Navigation, ArrowRight } from "lucide-react";
 
 export const metadata: Metadata = {
   title: `Careers - ${siteConfig.name}`,
-  description: `Join our team at ${siteConfig.name}. We're hiring friendly, dependable people to help run the plaza.`,
+  description: `Join our team at ${siteConfig.name}. We're hiring friendly, dependable people to help run the travel center.`,
 };
 
 const benefits = [

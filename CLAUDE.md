@@ -1,7 +1,7 @@
-# Lerdo Travel Plaza - Project Memory
+# Lerdo Travel Center Sinclair - Project Memory
 
 ## Project Overview
-Mobile-first website for Lerdo Travel Plaza, a truck stop in Lerdo, CA. Built with Next.js 15, TypeScript, and Tailwind CSS.
+Mobile-first website for Lerdo Travel Center Sinclair, a truck stop in Buttonwillow, CA. Built with Next.js 15, TypeScript, and Tailwind CSS.
 
 ## Tech Stack
 - **Framework**: Next.js 16 (App Router)
@@ -58,7 +58,7 @@ links still resolve — **do not remove those redirects.**
   Garamond on large headings only, Inter everywhere functional. Accent red is
   the one action colour; brass is vegetarian tags and nothing else. Every
   colour pair is WCAG AA at body size — check before changing a value.
-- The plaza `Navbar` returns `null` under `/tandoori-nights` so the two
+- The travel center `Navbar` returns `null` under `/tandoori-nights` so the two
   identities don't collide.
 - **Phone ordering only.** There is no online ordering service — never render
   a checkout or imply one exists.
@@ -109,5 +109,24 @@ npm start      # Start production server
 - typescript: ^5.9.3
 - sharp: ^0.34.5 (dev — image pipeline only)
 
+### Business identity and location
+The business is **Lerdo Travel Center Sinclair** — not "Lerdo Travel Plaza",
+which is an old name that was wrong across the whole site until Jan 2027, and
+not `lerdotravelplaza.com`, a dead host that still appears in comments as a
+record of a past bug. Do not reintroduce either.
+
+Coordinates in `config/site.ts` and `config/tandoori.ts` are read off the
+Google Maps listing (`0x80eb077fa2fe1835:0x625056e8eae0b4a2` →
+35.5003599, -119.5390587), and feed both JSON-LD blocks. They were ~43km out
+until Jan 2027. Verify against the listing, never against a geocoded address.
+
+`tandooriConfig.mapsUrl` uses `destination_place_id` so Directions land on the
+restaurant's own listing rather than somewhere on a large forecourt.
+
+## Pages (unlisted)
+`/tandoori-nights/review` is the QR-card landing page. It is deliberately
+absent from the nav, the footer and `app/sitemap.ts`, and sets noindex. Do not
+link to it or add it to `robots.txt`.
+
 ## Last Updated
-2026-12-27
+2027-01-01

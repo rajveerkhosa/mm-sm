@@ -18,7 +18,7 @@ import { tandooriConfig as t } from "@/config/tandoori";
  * is the part that was ever worth having.
  *
  * Every answer below is checkable against config/tandoori.ts, the menu JSON,
- * or the plaza's verified amenity list. Nothing is inferred. Where a fact is
+ * or the travel center's verified amenity list. Nothing is inferred. Where a fact is
  * not established — card payment at the counter, for one — there is no
  * question about it rather than a confident guess.
  */
@@ -27,7 +27,7 @@ const QUESTIONS: { q: string; a: React.ReactNode }[] = [
     q: "Where exactly is Tandoori Nights?",
     a: (
       <>
-        Inside Lerdo Travel Plaza at {t.address.street}, {t.address.city},{" "}
+        Inside Lerdo Travel Center Sinclair at {t.address.street}, {t.address.city},{" "}
         {t.address.state} {t.address.zip} — about a minute from Interstate 5 on
         West Lerdo Highway. It is the same building as the fuel and the store;
         walk in and the counter is right there. There is no separate entrance to
@@ -39,7 +39,7 @@ const QUESTIONS: { q: string; a: React.ReactNode }[] = [
     q: "What are the hours?",
     a: (
       <>
-        {t.hours.label.toLowerCase()}, {t.hours.display}. The plaza around it is
+        {t.hours.label.toLowerCase()}, {t.hours.display}. The travel center around it is
         open 24 hours, but the kitchen keeps those hours.
       </>
     ),
@@ -90,8 +90,8 @@ const QUESTIONS: { q: string; a: React.ReactNode }[] = [
     q: "Is there truck parking?",
     a: (
       <>
-        Yes. Lerdo Travel Plaza has truck parking on site, along with high-flow
-        diesel, DEF at the pump and E85. The plaza is open 24 hours even when
+        Yes. Lerdo Travel Center Sinclair has truck parking on site, along with high-flow
+        diesel, DEF at the pump and E85. The travel center is open 24 hours even when
         the kitchen is not.
       </>
     ),
@@ -101,7 +101,7 @@ const QUESTIONS: { q: string; a: React.ReactNode }[] = [
     a: (
       <>
         Both. You order at the counter and can take it with you or eat at the
-        plaza. Most plates are ready in minutes.
+        travel center. Most plates are ready in minutes.
       </>
     ),
   },
@@ -109,7 +109,7 @@ const QUESTIONS: { q: string; a: React.ReactNode }[] = [
     q: "How far off I-5 is it?",
     a: (
       <>
-        About a minute. The plaza sits on West Lerdo Highway just east of the
+        About a minute. The travel center sits on West Lerdo Highway just east of the
         interstate, so it is a short turn off and back on — worth knowing if you
         are driving between Los Angeles and the Bay Area and would rather not
         lose twenty minutes to a detour.

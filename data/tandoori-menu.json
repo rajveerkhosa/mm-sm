@@ -442,7 +442,7 @@
         },
         {
           "name": "Soft Drinks & Cold Beverages",
-          "description": "Fountain, cans, bottles, energy drinks, water, coffee — full selection from the travel plaza store",
+          "description": "Fountain, cans, bottles, energy drinks, water, coffee — full selection from the travel center store",
           "price": "",
           "image": null,
           "vegetarian": false,
@@ -450,7 +450,7 @@
         },
         {
           "name": "Beer & Alcoholic Beverages",
-          "description": "Available in the travel plaza store. Must be 21+ with valid ID.",
+          "description": "Available in the travel center store. Must be 21+ with valid ID.",
           "price": "",
           "image": null,
           "vegetarian": false,

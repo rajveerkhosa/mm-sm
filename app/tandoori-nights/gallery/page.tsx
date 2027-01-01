@@ -7,7 +7,7 @@ import { dishImage } from "@/lib/tandoori";
 export const metadata: Metadata = {
   title: "Gallery",
   description:
-    "Photographs of the food at Tandoori Nights — curries, tandoori dishes, fresh breads and desserts. Inside Lerdo Travel Plaza, Buttonwillow CA.",
+    "Photographs of the food at Tandoori Nights — curries, tandoori dishes, fresh breads and desserts. Inside Lerdo Travel Center Sinclair, Buttonwillow CA.",
   alternates: { canonical: "/tandoori-nights/gallery" },
 };
 

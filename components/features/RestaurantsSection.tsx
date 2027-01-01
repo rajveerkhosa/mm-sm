@@ -67,7 +67,7 @@ export function RestaurantsSection() {
             </h3>
             <p className="text-white/55 text-base leading-relaxed mb-8">
               Hand-crafted curries, fresh-baked naan straight from the tandoor, fragrant biryanis, and bold,
-              warming spices. Authentic Indian cooking — served hot, served fast, served right inside the plaza.
+              warming spices. Authentic Indian cooking — served hot, served fast, served right inside the travel center.
             </p>
 
             {/* Quick highlights */}

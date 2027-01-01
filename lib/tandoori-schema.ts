@@ -95,7 +95,7 @@ export function restaurantSchema() {
     "@id": RESTAURANT_ID,
     name: t.name,
     description:
-      "Indian and Punjabi restaurant inside Lerdo Travel Plaza in Buttonwillow, California, one minute from Interstate 5. Butter chicken, biryani, tandoori dishes and fresh naan, cooked to order.",
+      "Indian and Punjabi restaurant inside Lerdo Travel Center Sinclair in Buttonwillow, California, one minute from Interstate 5. Butter chicken, biryani, tandoori dishes and fresh naan, cooked to order.",
     url: TANDOORI_URL,
     telephone: t.phone,
     email: t.email,
@@ -137,7 +137,7 @@ export function restaurantSchema() {
       `${SITE_URL}/tandoori-nights/images/dishes/butter-chicken.jpg`,
       `${SITE_URL}/tandoori-nights/images/dishes/tandoori-chicken.jpg`,
     ],
-    // Models the real arrangement: a restaurant operating inside the plaza.
+    // Models the real arrangement: a restaurant operating inside the travel center.
     containedInPlace: {
       "@type": "LocalBusiness",
       "@id": SITE_URL,
@@ -154,7 +154,7 @@ export function breadcrumbSchema(trail: { name: string; path: string }[]) {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { name: "Lerdo Travel Plaza", url: SITE_URL },
+      { name: "Lerdo Travel Center Sinclair", url: SITE_URL },
       { name: "Tandoori Nights", url: TANDOORI_URL },
       ...trail.map((c) => ({ name: c.name, url: `${TANDOORI_URL}${c.path}` })),
     ].map((item, i) => ({

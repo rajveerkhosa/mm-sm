@@ -30,7 +30,7 @@ export function Footer() {
                 <span className="text-white font-black text-base">L</span>
               </div>
               <span className="text-white font-bold text-sm font-display">
-                Lerdo Travel Plaza
+                Lerdo Travel Center Sinclair
               </span>
             </div>
             <p className="text-white/55 text-sm leading-relaxed mb-5">

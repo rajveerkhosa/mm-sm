@@ -5,7 +5,7 @@ import { SectionLabel } from "./SectionLabel";
 
 /**
  * Location as the advantage it actually is. Honest about the setting — this is
- * a counter inside a travel plaza, not a dining room — and leans on the thing
+ * a counter inside a travel center, not a dining room — and leans on the thing
  * that setting genuinely gives a traveller: everything else is already here.
  */
 export function LocationBand() {
@@ -16,7 +16,7 @@ export function LocationBand() {
   const perks = [
     { Icon: Truck, label: "Truck parking on site" },
     { Icon: Fuel, label: "Diesel, DEF and E85" },
-    { Icon: Clock3, label: "Plaza open 24/7" },
+    { Icon: Clock3, label: "Travel center open 24/7" },
   ];
 
   return (

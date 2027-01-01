@@ -2,7 +2,7 @@ import { MetadataRoute } from "next";
 import { SITE_URL } from "@/config/site";
 
 /**
- * robots.txt for the whole domain — the plaza and the Tandoori Nights subsite.
+ * robots.txt for the whole domain — the travel center and the Tandoori Nights subsite.
  *
  * This previously advertised the sitemap at "lerdotravelplaza.com", a host that
  * does not resolve at all. Every crawler that asked for the sitemap was being

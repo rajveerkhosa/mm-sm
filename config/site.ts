@@ -11,7 +11,7 @@ export const SITE_URL = "https://lerdotravelcenter.com";
 
 export const siteConfig = {
   // Brand Information
-  name: "Lerdo Travel Plaza",
+  name: "Lerdo Travel Center Sinclair",
   alternativeName: "Lerdo Travel Center",
   truckBrand: "Lerdo Truck Center",
   tagline: "Clean fuel stop for professional drivers",
@@ -26,9 +26,12 @@ export const siteConfig = {
     city: "Buttonwillow",
     state: "CA",
     zip: "93206",
+    // Previously Westside Parkway, Bakersfield — ~43km east of the site, and
+    // wired straight into the LocalBusiness JSON-LD. Taken from the Google
+    // Maps listing; reverse-geocodes to 24574 Lerdo Highway.
     coordinates: {
-      lat: 35.3619,
-      lng: -119.1012,
+      lat: 35.5003599,
+      lng: -119.5390587,
     },
   },
 
@@ -38,7 +41,7 @@ export const siteConfig = {
     { day: "Monday - Sunday", hours: "Open 24 Hours" },
   ],
 
-  // Google Maps — turn-by-turn directions straight to the plaza
+  // Google Maps — turn-by-turn directions straight to the travel center
   mapsUrl:
     "https://www.google.com/maps/dir/?api=1&destination=24574+W+Lerdo+Hwy%2C+Buttonwillow%2C+CA+93206",
 
@@ -130,7 +133,7 @@ export const siteConfig = {
     ],
   },
 
-  // Restaurant hours — the plaza itself is 24/7, the kitchens are not
+  // Restaurant hours — the travel center itself is 24/7, the kitchens are not
   restaurantHours: "11:00 AM – 9:00 PM Daily",
   chestersHours: "5:00 AM – 10:00 PM Daily",
 
@@ -173,7 +176,7 @@ export const siteConfig = {
     },
     {
       question: "Do you have showers?",
-      answer: "Showers are coming soon to Lerdo Travel Plaza. Check back for updates.",
+      answer: "Showers are coming soon to Lerdo Travel Center Sinclair. Check back for updates.",
     },
     {
       question: "What food do you have on-site?",

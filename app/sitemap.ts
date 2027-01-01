@@ -3,7 +3,7 @@ import { SITE_URL as baseUrl } from "@/config/site";
 import { menu, dishImage } from "@/lib/tandoori";
 
 /**
- * Sitemap for the whole domain — the plaza and the Tandoori Nights subsite.
+ * Sitemap for the whole domain — the travel center and the Tandoori Nights subsite.
  *
  * Previously every URL here pointed at "lerdotravelplaza.com", a host that
  * does not resolve, so the file was worse than useless. It now builds from the

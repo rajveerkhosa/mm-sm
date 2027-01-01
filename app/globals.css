@@ -160,7 +160,7 @@
 
 /* ─────────────────────────────────────────────────────────────────────────
    Tandoori Nights subsite
-   Scoped to .tandoor-root so none of it reaches the plaza pages.
+   Scoped to .tandoor-root so none of it reaches the travel center pages.
    ───────────────────────────────────────────────────────────────────────── */
 
 /* Scroll-reveal. Hidden state is CSS, not React state, so the server renders

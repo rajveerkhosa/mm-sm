@@ -23,12 +23,12 @@ export const metadata: Metadata = {
     template: "%s | Tandoori Nights",
   },
   description:
-    "Punjabi and Indian cooking served fresh inside Lerdo Travel Plaza, one minute off Interstate 5 in Buttonwillow. Butter chicken, biryani, tandoori wings and naan from the clay oven. Open daily 11am–9pm.",
+    "Punjabi and Indian cooking served fresh inside Lerdo Travel Center Sinclair, one minute off Interstate 5 in Buttonwillow. Butter chicken, biryani, tandoori wings and naan from the clay oven. Open daily 11am–9pm.",
   keywords: [
     "Indian food Buttonwillow",
     "Indian restaurant near I-5",
     "Indian food Lerdo Highway",
-    "Indian food near Lerdo Travel Plaza",
+    "Indian food near Lerdo Travel Center Sinclair",
     "Punjabi food Buttonwillow CA",
     "butter chicken Buttonwillow",
     "tandoori Buttonwillow",
@@ -62,7 +62,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Tandoori Nights — Indian Food off I-5",
     description:
-      "Punjabi cooking inside Lerdo Travel Plaza, Buttonwillow CA. Open daily 11am–9pm.",
+      "Punjabi cooking inside Lerdo Travel Center Sinclair, Buttonwillow CA. Open daily 11am–9pm.",
     images: ["/tandoori-nights/images/hero/hero-desktop-1280w.jpg"],
   },
 };

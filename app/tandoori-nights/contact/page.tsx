@@ -8,7 +8,7 @@ import { SectionLabel } from "@/components/tandoori/SectionLabel";
 export const metadata: Metadata = {
   title: "Visit",
   description:
-    "Tandoori Nights is at 24574 West Lerdo Hwy, Buttonwillow, CA 93206, inside Lerdo Travel Plaza off I-5. Open daily 11am–9pm. Call (661) 594-8090 to order ahead.",
+    "Tandoori Nights is at 24574 West Lerdo Hwy, Buttonwillow, CA 93206, inside Lerdo Travel Center Sinclair off I-5. Open daily 11am–9pm. Call (661) 594-8090 to order ahead.",
   alternates: { canonical: "/tandoori-nights/contact" },
 };
 
@@ -82,7 +82,7 @@ export default function ContactPage() {
               <Item Icon={Truck} term="Parking">
                 Car and truck parking on site
                 <p className="mt-2 text-sm text-tandoor-muted">
-                  Room for rigs — the plaza is built for them.
+                  Room for rigs — the travel center is built for them.
                 </p>
               </Item>
             </dl>

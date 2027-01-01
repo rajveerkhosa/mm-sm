@@ -38,7 +38,7 @@ export function Navbar() {
   }, [open]);
 
   // The Tandoori Nights subsite carries its own navigation and a different
-  // visual identity; the plaza header would fight it. Bail out after the hooks
+  // visual identity; the travel center header would fight it. Bail out after the hooks
   // so hook order never changes between routes.
   if (pathname?.startsWith("/tandoori-nights")) return null;
 
@@ -60,7 +60,7 @@ export function Navbar() {
             </div>
             <div className="hidden sm:block">
               <span className="text-white font-bold text-sm md:text-base font-display tracking-wide">
-                Lerdo Travel Plaza
+                Lerdo Travel Center Sinclair
               </span>
             </div>
           </a>
@@ -68,7 +68,7 @@ export function Navbar() {
           {/* Mobile-only: centered Tandoori Nights pill */}
           <a
             href="/tandoori-nights"
-            aria-label="Tandoori Nights — Indian restaurant inside the plaza"
+            aria-label="Tandoori Nights — Indian restaurant inside the travel center"
             className="md:hidden absolute left-1/2 -translate-x-1/2 group inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full overflow-hidden whitespace-nowrap"
           >
             <span aria-hidden="true" className="absolute inset-0 bg-gradient-to-r from-sinclair-red to-sinclair-red/85 rounded-full shadow-md shadow-sinclair-red/30" />
@@ -96,7 +96,7 @@ export function Navbar() {
             {/* Emphasized Tandoori Nights link */}
             <a
               href="/tandoori-nights"
-              aria-label="Tandoori Nights — Indian restaurant inside the plaza"
+              aria-label="Tandoori Nights — Indian restaurant inside the travel center"
               className="group relative inline-flex items-center gap-2 px-4 py-2 rounded-lg overflow-hidden transition-all duration-300"
             >
               <span aria-hidden="true" className="absolute inset-0 bg-gradient-to-r from-sinclair-red/90 to-sinclair-red rounded-lg" />

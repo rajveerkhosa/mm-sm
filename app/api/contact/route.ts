@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 
 const TO_EMAIL = "lerdotc@gmail.com";
-const FROM_EMAIL = process.env.CONTACT_FROM_EMAIL || "Lerdo Travel Plaza <onboarding@resend.dev>";
+const FROM_EMAIL = process.env.CONTACT_FROM_EMAIL || "Lerdo Travel Center Sinclair <onboarding@resend.dev>";
 
 export async function POST(request: NextRequest) {
   try {
@@ -27,13 +27,13 @@ export async function POST(request: NextRequest) {
 
     const subject = `New contact form message from ${name}`;
     const html = `
-      <h2>New message from the Lerdo Travel Plaza website</h2>
+      <h2>New message from the Lerdo Travel Center Sinclair website</h2>
       <p><strong>Name:</strong> ${escapeHtml(name)}</p>
       <p><strong>Email:</strong> <a href="mailto:${escapeHtml(email)}">${escapeHtml(email)}</a></p>
       <p><strong>Message:</strong></p>
       <p>${escapeHtml(message).replace(/\n/g, "<br />")}</p>
     `;
-    const text = `New message from the Lerdo Travel Plaza website\n\nName: ${name}\nEmail: ${email}\n\nMessage:\n${message}`;
+    const text = `New message from the Lerdo Travel Center Sinclair website\n\nName: ${name}\nEmail: ${email}\n\nMessage:\n${message}`;
 
     const apiKey = process.env.RESEND_API_KEY;
     if (apiKey) {
