@@ -107,14 +107,17 @@ export default function ContactPage() {
             </div>
           </Reveal>
 
+          {/* Definite height, for the same reason as the home page's map:
+              `h-full` against a `min-h` parent gave Google a canvas smaller
+              than the frame and the map drew into one corner of it. */}
           <Reveal delay={120} className="lg:col-span-7">
-            <div className="h-full overflow-hidden rounded-2xl border border-tandoor-line">
+            <div className="overflow-hidden rounded-2xl border border-tandoor-line">
               <iframe
                 title={`Map showing ${t.name} at ${fullAddress}`}
-                src={`https://maps.google.com/maps?q=${encodeURIComponent(fullAddress)}&output=embed`}
+                src={t.mapEmbedUrl}
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                className="h-full min-h-[26rem] w-full border-0 grayscale-[0.35] contrast-[1.05] lg:min-h-[34rem]"
+                className="block h-[24rem] w-full border-0 grayscale-[0.35] contrast-[1.05] sm:h-[28rem] lg:h-[34rem]"
               />
             </div>
           </Reveal>

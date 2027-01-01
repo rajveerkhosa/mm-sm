@@ -123,6 +123,13 @@ until Jan 2027. Verify against the listing, never against a geocoded address.
 `tandooriConfig.mapsUrl` uses `destination_place_id` so Directions land on the
 restaurant's own listing rather than somewhere on a large forecourt.
 
+`tandooriConfig.mapEmbedUrl` deliberately queries by NAME AND ADDRESS. The
+legacy `output=embed` endpoint silently ignores `q=place_id:…` and renders a
+world map, and a bare lat/lng drops an unlabelled pin next to a neighbouring
+business's caption. Embedded maps also need a DEFINITE height — `h-full`
+inside a `min-h` parent leaves Google's canvas sized to a fraction of the
+frame, which is what broke both maps until Jan 2027.
+
 ## Pages (unlisted)
 `/tandoori-nights/review` is the QR-card landing page. It is deliberately
 absent from the nav, the footer and `app/sitemap.ts`, and sets noindex. Do not

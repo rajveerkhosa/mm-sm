@@ -5,6 +5,23 @@
  * restaurant. Anything a customer could act on (call, drive, show up) is here
  * so it is edited in one place instead of being retyped into every page.
  */
+/**
+ * The restaurant's own entry in Google Maps.
+ *
+ * Everything that has to point at the actual building — directions, the
+ * embedded map — is derived from this id rather than from a geocoded address
+ * string. The travel center forecourt is a big site with more than one
+ * business on it, and an address alone lands the pin wherever Google decides
+ * the parcel's centre is, which is not the door.
+ *
+ * It encodes the same place as the listing's `0x80eb077fa2fe1835:0x625056e8eae0b4a2`.
+ */
+const PLACE_ID = "ChIJNRj-on8H64ARorTg6uhWUGI";
+
+/** Human-readable fallback Maps shows if the id is ever retired. */
+const PLACE_LABEL =
+  "Tandoori Nights Indian Cuisine, 24574 W Lerdo Hwy, Buttonwillow, CA 93206";
+
 export const tandooriConfig = {
   name: "Tandoori Nights",
   tagline: "Authentic Indian Cuisine",
@@ -40,15 +57,25 @@ export const tandooriConfig = {
     closes: "21:00",
   },
 
-  // Directions to the RESTAURANT'S OWN Maps listing, not to a geocoded
-  // address string — a travel centre forecourt is a big site and the address
-  // alone can drop the pin at the wrong end of it. `destination_place_id` is
-  // the stable, documented way to name the exact place; the human-readable
-  // `destination` is the fallback Maps shows if the id is ever retired.
+  placeId: PLACE_ID,
+
+  /** Turn-by-turn directions, opened by every "Directions" control. */
   mapsUrl:
     "https://www.google.com/maps/dir/?api=1" +
-    "&destination=Tandoori+Nights+Indian+Cuisine%2C+24574+W+Lerdo+Hwy%2C+Buttonwillow%2C+CA+93206" +
-    "&destination_place_id=ChIJNRj-on8H64ARorTg6uhWUGI",
+    `&destination=${encodeURIComponent(PLACE_LABEL)}` +
+    `&destination_place_id=${PLACE_ID}`,
+
+  /**
+   * Source for the embedded maps. Must be rendered inside an iframe.
+   *
+   * Queried by NAME AND ADDRESS, not by place id and not by bare coordinates.
+   * The legacy `output=embed` endpoint silently ignores a `place_id:` query
+   * and falls back to a world map, and a lat/lng query drops an unlabelled
+   * pin whose nearest caption is the neighbouring business — which reads as
+   * if that is where you are going. Name and address resolves to the listing
+   * and labels the pin "Tandoori Nights Indian Cuisine".
+   */
+  mapEmbedUrl: `https://maps.google.com/maps?q=${encodeURIComponent(PLACE_LABEL)}&z=16&output=embed`,
 
   // Phone is the only way to order ahead. There is no online ordering service,
   // so the site must never render a checkout or imply one exists.

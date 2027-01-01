@@ -17,7 +17,7 @@ import { listing, reviews } from "@/lib/tandoori-reviews";
 export function Reviews() {
   return (
     <section className="border-t border-tandoor-line">
-      <div className="mx-auto max-w-6xl px-5 py-24 lg:px-8 lg:py-32">
+      <div className="mx-auto max-w-6xl px-5 py-16 sm:py-24 lg:px-8 lg:py-32">
         <Reveal className="max-w-2xl">
           <SectionLabel>From the road</SectionLabel>
           <h2 className="mt-4 font-tandoor text-[2.6rem] font-semibold leading-[1.06] tracking-[-0.015em] text-tandoor-ink sm:text-[3.4rem]">
@@ -35,12 +35,35 @@ export function Reviews() {
           </div>
         </Reveal>
 
-        <ul className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3 lg:gap-8">
+        {/* Phones get a swipeable row, not six stacked cards — stacked, this
+            band ran about six screens tall and buried the FAQ under it. The
+            card peeking in from the right edge is what says "there are more",
+            so the row bleeds past the page gutter rather than ending flush.
+            From `sm` up there is room for a real grid and it becomes one.
+
+            tabIndex makes the row scrollable by keyboard, which a scroll
+            container owes anyone not using a touchscreen. It costs one extra
+            tab stop on desktop, where the grid does not scroll — worth it. */}
+        <ul
+          tabIndex={0}
+          aria-label="Customer reviews"
+          className="-mx-5 mt-10 flex snap-x snap-mandatory gap-4 overflow-x-auto px-5 pb-1 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:mx-0 sm:mt-14 sm:grid sm:snap-none sm:grid-cols-2 sm:gap-6 sm:overflow-visible sm:px-0 lg:grid-cols-3 lg:gap-8"
+        >
           {reviews.map((r, i) => (
-            <Reveal as="li" key={r.name} delay={i * 70} className="h-full">
-              <figure className="flex h-full flex-col rounded-xl border border-tandoor-line bg-tandoor-raised/60 p-6">
+            <Reveal
+              as="li"
+              key={r.name}
+              delay={i * 70}
+              className="w-[78vw] shrink-0 snap-start sm:w-auto sm:shrink"
+            >
+              <figure className="flex h-full flex-col rounded-xl border border-tandoor-line bg-tandoor-raised/60 p-5 sm:p-6">
                 <Stars value={r.rating} className="mb-4" />
-                <blockquote className="flex-1 text-[0.95rem] leading-relaxed text-tandoor-ink">
+                {/* Clamped on phones so every card in the row is the same
+                    height and none of them is a wall of text; the full quote
+                    stays in the markup, and `line-clamp` supplies the ellipsis
+                    itself rather than us cutting the string and risking a
+                    half-word. Unclamped from `sm` up, where there is room. */}
+                <blockquote className="line-clamp-[7] flex-1 text-[0.95rem] leading-relaxed text-tandoor-ink sm:line-clamp-none">
                   &ldquo;{r.text}&rdquo;
                 </blockquote>
                 <figcaption className="mt-5 border-t border-tandoor-line pt-4 text-sm font-medium text-tandoor-muted">
@@ -51,7 +74,7 @@ export function Reviews() {
           ))}
         </ul>
 
-        <Reveal className="mt-12">
+        <Reveal className="mt-10 sm:mt-12">
           <a
             href={listing.url}
             target="_blank"

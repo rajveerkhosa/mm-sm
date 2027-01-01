@@ -74,16 +74,19 @@ export function LocationBand() {
           </a>
         </Reveal>
 
-        <Reveal delay={120} className="min-h-[22rem]">
-          <div className="h-full overflow-hidden rounded-2xl border border-tandoor-line">
+        {/* The iframe gets a DEFINITE height, not `h-full` inside a
+            `min-h` parent. Percentage heights resolve against a definite
+            parent height; `min-h` is not one, so the old chain left Google's
+            canvas sized to something smaller than the box and the map
+            rendered into the top-left corner of an empty rounded rectangle. */}
+        <Reveal delay={120}>
+          <div className="overflow-hidden rounded-2xl border border-tandoor-line">
             <iframe
               title={`Map showing ${t.name} at ${t.address.street}, ${t.address.city}`}
-              src={`https://maps.google.com/maps?q=${encodeURIComponent(
-                `${t.address.street}, ${t.address.city}, ${t.address.state} ${t.address.zip}`,
-              )}&output=embed`}
+              src={t.mapEmbedUrl}
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              className="h-full min-h-[22rem] w-full border-0 grayscale-[0.35] contrast-[1.05]"
+              className="block h-[20rem] w-full border-0 grayscale-[0.35] contrast-[1.05] sm:h-[24rem] lg:h-[30rem]"
             />
           </div>
         </Reveal>
